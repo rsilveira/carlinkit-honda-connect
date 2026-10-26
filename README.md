@@ -1,5 +1,12 @@
 # carlinkit-hrv
 
+> **This project is no longer maintained.** The car it was developed for is gone, so there is
+> no test vehicle anymore. The code, captures and findings stay here as they are, under the
+> same license, for anyone who wants to fork them. Issues and pull requests will not be
+> answered. The last tagged release is `v3.2.0`; `main` carries 21 later commits (audio
+> playback on a dedicated worker, dongle settings, diagnostics and bench tooling). The
+> intermittent audio stutter over Wi-Fi described below was never resolved.
+
 Wireless **CarPlay / Android Auto** on **Honda Connect** head units running **Android 4.0**,
 using a Carlinkit dongle. Developed and tested on a 2016 Honda HR-V EXL.
 
